@@ -23,12 +23,12 @@ Download https://www.dropbox.com/s/ukhxokprj2fxy3y/LightZone-Installer.exe and r
 
 ## Fedora
 ### 18
-    yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Fedora_18/home:ktgw0316:LightZone.repo
-    yum install lightzone
+    sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Fedora_18/home:ktgw0316:LightZone.repo
+    sudo yum install lightzone
 
 ### 17
-    yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Fedora_17/home:ktgw0316:LightZone.repo
-    yum install lightzone
+    sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Fedora_17/home:ktgw0316:LightZone.repo
+    sudo yum install lightzone
 
 ## OpenSUSE
 ### 12.3
