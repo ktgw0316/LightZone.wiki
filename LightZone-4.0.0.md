@@ -1,5 +1,11 @@
 # Installation instructions
 
+## Windows
+
+Download https://www.dropbox.com/s/ukhxokprj2fxy3y/LightZone-Installer.exe and run.
+
+'''TODO add checksums'''
+
 ## Debian
 ### 7
     sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/Release.key 
