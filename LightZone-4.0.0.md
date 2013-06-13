@@ -2,7 +2,7 @@
 
 ## Windows
 
-Download https://www.dropbox.com/s/ukhxokprj2fxy3y/LightZone-Installer.exe and run.
+Download https://www.dropbox.com/s/ongz0p12svliopf/LightZone-Installer-4.0.0.exe and run.
 
 '''TODO add checksums'''
 
