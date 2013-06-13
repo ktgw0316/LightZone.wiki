@@ -10,8 +10,7 @@ Download https://www.dropbox.com/s/ukhxokprj2fxy3y/LightZone-Installer.exe and r
 ### 7
 Run following commands as root:
 
-    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_7.0/Release.key 
-    apt-key add - 
+    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_7.0/Release.key | apt-key add - 
     sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_7.0/ ./' > /etc/apt/sources.list.d/lightzone.list" 
     apt-get update 
     apt-get install lightzone
@@ -19,8 +18,7 @@ Run following commands as root:
 ### 6
 Run following commands as root:
 
-    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/Release.key 
-    apt-key add - 
+    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/Release.key | apt-key add - 
     sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/ ./' > /etc/apt/sources.list.d/lightzone.list" 
     apt-get update 
     apt-get install lightzone
@@ -52,15 +50,13 @@ Run following commands as root:
 
 ## Ubuntu (and derivatives)
 ### 13.04
-    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_13.04/Release.key 
-    sudo apt-key add - 
+    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_13.04/Release.key | sudo apt-key add - 
     sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_13.04/ ./' > /etc/apt/sources.list.d/lightzone.list" 
     sudo apt-get update 
     sudo apt-get install lightzone
 
 ### 12.10
-    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_12.10/Release.key 
-    sudo apt-key add - 
+    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_12.10/Release.key | sudo apt-key add - 
     sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_12.10/ ./' > /etc/apt/sources.list.d/lightzone.list" 
     sudo apt-get update 
     sudo apt-get install lightzone
