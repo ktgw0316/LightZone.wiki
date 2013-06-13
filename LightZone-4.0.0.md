@@ -8,18 +8,22 @@ Download https://www.dropbox.com/s/ukhxokprj2fxy3y/LightZone-Installer.exe and r
 
 ## Debian
 ### 7
-    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/Release.key 
-    sudo apt-key add - 
-    sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/ ./' > /etc/apt/sources.list.d/lightzone.list" 
-    sudo apt-get update 
-    sudo apt-get install lightzone
+Run following commands as root:
+
+    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_7.0/Release.key 
+    apt-key add - 
+    sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_7.0/ ./' > /etc/apt/sources.list.d/lightzone.list" 
+    apt-get update 
+    apt-get install lightzone
 
 ### 6
-    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/Release.key 
-    sudo apt-key add - 
-    sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/ ./' > /etc/apt/sources.list.d/lightzone.list" 
-    sudo apt-get update 
-    sudo apt-get install lightzone
+Run following commands as root:
+
+    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/Release.key 
+    apt-key add - 
+    sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Debian_6.0/ ./' > /etc/apt/sources.list.d/lightzone.list" 
+    apt-get update 
+    apt-get install lightzone
 
 ## Fedora
 ### 18
