@@ -51,14 +51,8 @@ Run following commands as root:
     sudo zypper install lightzone
 
 ## Ubuntu (and derivatives)
-### 13.04
+
     sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_13.04/Release.key | sudo apt-key add - 
     sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_13.04/ ./' > /etc/apt/sources.list.d/lightzone.list" 
-    sudo apt-get update 
-    sudo apt-get install lightzone
-
-### 12.10
-    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_12.10/Release.key | sudo apt-key add - 
-    sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/xUbuntu_12.10/ ./' > /etc/apt/sources.list.d/lightzone.list" 
     sudo apt-get update 
     sudo apt-get install lightzone
