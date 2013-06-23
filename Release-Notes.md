@@ -1,0 +1,92 @@
+# Release notes
+
+## Version 4.0.0
+- LightZone is open-source software released under BSD license
+- Copy protection removed (Pavel Benak)
+- A lot of fixes for building on all recent platforms (Windows, Linux, Mac OS) (Masahiro Kitagawa, Pavel Benak, Visa Jokelainen, Doug Pardee)
+- Libraries upgrade - libjpeg replaced with libjpeg-turbo for faster JPEG loading and saving (Masahiro Kitagawa)
+- dcraw updated to latest version (Doug Pardee)
+- On Linux platform icons and desktop files were added (Andreas Rother)
+- On Linux platform LightZone memory is allocated dynamically based on amount of RAM (Andreas Rother)
+- On Linux platform LightZone is distributed as packages for distributions (Masahiro Kitagawa, Andreas Rother)
+- Fixed luminance selection problem on Linux platform (Michael Schulze)
+- Fixed program crash on Linux platform when loading RAW files (Masahiro Kitagawa)
+- Fixed problem with saving files into directories with more than one byte characters in UTF-8 encoding (Pavel Benak, Doug Pardee)
+- Fixed problem with saving files into directories with four byte UTF-8 characters (Masahiro Kitagawa)
+- Fix for line artifacts on Linux platform (Masahiro Kitagawa)
+- Fix for size of exported files (Masahiro Kitagawa)
+- Translations added:
+ - Japanese (Masahiro Kitagawa)
+ - Spanish (Roberto Quintero)
+- Added RAW tone curves for cameras from LightZombie project (Doug Pardee)
+  
+  New camera models supported:
+ - CANON EOS 1100D
+ - CANON EOS 5D MARK III
+ - CANON EOS 600D
+ - CANON EOS 60D
+ - CANON EOS 650D
+ - CANON EOS DIGITAL REBEL XS
+ - CANON EOS DIGITAL REBEL XSI
+ - CANON EOS KISS DIGITAL X
+ - CANON EOS KISS F
+ - CANON EOS KISS X2
+ - CANON EOS KISS X3
+ - CANON EOS KISS X4
+ - CANON EOS KISS X5
+ - CANON EOS KISS X50
+ - CANON EOS KISS X6I
+ - CANON EOS M
+ - CANON EOS REBEL T3
+ - CANON EOS REBEL T3I
+ - CANON EOS REBEL T4I
+ - CANON POWERSHOT G1 X
+ - CANON POWERSHOT G15
+ - CANON POWERSHOT S100
+ - CANON POWERSHOT S110
+ - CANON POWERSHOT S95
+ - CANON POWERSHOT SX50 HS
+ - FUJIFILM FINEPIX X100
+ - FUJIFILM X-E1
+ - FUJIFILM X-PRO1
+ - FUJIFILM X-S1
+ - FUJIFILM X10
+ - FUJIFILM XF1
+ - NIKON 1 J1
+ - NIKON 1 J2
+ - NIKON 1 V1
+ - NIKON D3100
+ - NIKON D3200
+ - NIKON D4
+ - NIKON D5000
+ - NIKON D5100
+ - NIKON D7000
+ - NIKON D800
+ - OLYMPUS IMAGING CORP5.lzt
+ - OLYMPUS IMAGING CORPM5.lzt
+ - OLYMPUS IMAGING CORPPL5.lzt
+ - OLYMPUS IMAGING CORPPM2.lzt
+ - PANASONIC DMC-FZ150
+ - PANASONIC DMC-G3
+ - PANASONIC DMC-GF2
+ - PANASONIC DMC-GF3
+ - PANASONIC DMC-GX1
+ - PANASONIC DMC-LX5
+ - PENTAX K-5
+ - PENTAX K-R
+ - RICOH GXR A12
+ - RICOH GXR MOUNT A12_VOIGTLANDER CS 35%2F5MM
+ - RICOH GXR
+ - SONY DSC-RX100
+ - SONY NEX-5N
+ - SONY NEX-5R
+ - SONY NEX-6
+ - SONY NEX-7
+ - SONY NEX-F3
+ - SONY SLT-A33
+ - SONY SLT-A35
+ - SONY SLT-A37
+ - SONY SLT-A55V
+ - SONY SLT-A57
+ - SONY SLT-A65V
+ - SONY SLT-A77V
