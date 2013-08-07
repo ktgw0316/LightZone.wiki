@@ -26,6 +26,10 @@ Run following commands as root:
     apt-get install lightzone
 
 ## Fedora
+### 19
+    sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Fedora_19/home:ktgw0316:LightZone.repo
+    sudo yum install lightzone
+
 ### 18
     sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone/Fedora_18/home:ktgw0316:LightZone.repo
     sudo yum install lightzone
