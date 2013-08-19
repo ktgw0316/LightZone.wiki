@@ -11,8 +11,8 @@ LightZone uses `dcraw` in the following ways:
 Previews and converting require `dcraw` to do a Raw-to-RGB conversion. The other operations merely extract data from the Raw file.
 
 This processing can be found in com.lightcrafts.utils.DCRaw. Parameter lists for `dcraw` currently are:
-* filmstrip thumbnails: `dcraw -F <outputfile> -v -e <filename>`
-* preview image: `dcraw -F <outputfile> -v -t 0 -o 1 -w -h <filename>`
+* extract thumbnail: `dcraw -F <outputfile> -v -e <filename>`
+* preview image (if thumbnail smaller than 1024x768): `dcraw -F <outputfile> -v -t 0 -o 1 -w -h <filename>`
 * analyze Raw file: `dcraw -v -i -t 0 <filename>`
 * analyze secondary images on Fuji SuperCCD Raw file: `dcraw -v -i -s 1 -t 0 <filename>`
 * extract Raw data (normal): `dcraw -F <outputfile> -v -j -H 1 -t 0 -d -4 <filename>`
