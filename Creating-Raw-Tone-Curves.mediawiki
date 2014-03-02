@@ -30,4 +30,4 @@ The following is optional.
 # Replace the version-8 header with a version-6 header from another Raw Tone Curve file.
 # Save the style file, then verify that it still works in LightZone.
 
-When copying the file into the LightZone Project source folder, copy it into <tt>lightcrafts/src/com/lightcrafts/ui/editor/assoc/resources</tt> and remove the <tt>CameraDefault;</tt> part of the file name.
+When copying the file into the LightZone Project source folder, copy it into <tt>lightcrafts/resources/com/lightcrafts/ui/editor/assoc/resources/</tt> and remove the <tt>CameraDefault;</tt> part of the file name.
